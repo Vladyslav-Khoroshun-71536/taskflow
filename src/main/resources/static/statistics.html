@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Statistics · TaskFlow</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/api.js"></script>
+  <script src="js/statistics.js" defer></script>
+</head>
+<body>
+<header></header>
+<main>
+  <div id="message" class="message"></div>
+  <h1>Statistics</h1>
+  <div class="cards" id="cards"></div>
+  <section class="panel">
+    <h2 style="margin-top:0">Completion</h2>
+    <div class="bar"><span id="completion-bar" style="width:0"></span></div>
+    <p id="completion-text" class="muted"></p>
+  </section>
+  <section class="panel">
+    <h2 style="margin-top:0">By category</h2>
+    <table>
+      <thead><tr><th>Category</th><th>Total</th><th>Completed</th><th>Progress</th></tr></thead>
+      <tbody id="by-category"></tbody>
+    </table>
+  </section>
+  <section class="panel">
+    <h2 style="margin-top:0">By priority</h2>
+    <table><tbody id="by-priority"></tbody></table>
+  </section>
+</main>
+</body>
+</html>
