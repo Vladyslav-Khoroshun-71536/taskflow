@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Categories · TaskFlow</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/api.js"></script>
+  <script src="js/categories.js" defer></script>
+</head>
+<body>
+<header></header>
+<main>
+  <div id="message" class="message"></div>
+  <h1>Categories</h1>
+  <section class="panel">
+    <form id="category-form" class="row">
+      <label>Name<input name="name" required maxlength="50" placeholder="e.g. University"></label>
+      <label style="flex:0;min-width:90px">Color<input name="color" type="color" value="#2563eb"></label>
+      <button type="submit" id="category-submit">Add category</button>
+      <button type="button" class="secondary" id="category-cancel" hidden>Cancel</button>
+    </form>
+  </section>
+  <section class="panel">
+    <table>
+      <thead><tr><th>Name</th><th>Tasks</th><th></th></tr></thead>
+      <tbody id="categories"></tbody>
+    </table>
+  </section>
+</main>
+</body>
+</html>
