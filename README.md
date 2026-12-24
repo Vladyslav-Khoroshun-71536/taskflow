@@ -7,7 +7,6 @@ TaskFlow is a web application for managing tasks in categories. Tasks have a pri
 | | |
 |---|---|
 | **Live application** | **[https://REPLACE-WITH-PUBLIC-URL](https://taskflow.coffeedev.dev/)** |
-| API documentation (Swagger UI) | https://REPLACE-WITH-PUBLIC-URL/swagger-ui.html |
 | Repository | https://github.com/REPLACE-OWNER/taskflow |
 
 ## Team
