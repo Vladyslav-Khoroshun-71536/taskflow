@@ -1,0 +1,57 @@
+### List tasks with filters
+GET http://localhost:8080/api/v1/tasks?completed=false&priority=HIGH&q=report
+
+### Get one task
+GET http://localhost:8080/api/v1/tasks/1
+
+### Create task
+POST http://localhost:8080/api/v1/tasks
+Content-Type: application/json
+
+{
+  "title": "Prepare defence",
+  "description": "Review REST API and tests",
+  "priority": "HIGH",
+  "dueDate": "2027-01-10",
+  "categoryId": 1
+}
+
+### Replace task
+PUT http://localhost:8080/api/v1/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Prepare defence",
+  "description": "Review architecture",
+  "priority": "MEDIUM",
+  "dueDate": "2027-01-12",
+  "categoryId": 1,
+  "completed": false
+}
+
+### Change status
+PATCH http://localhost:8080/api/v1/tasks/1/status
+Content-Type: application/json
+
+{ "completed": true }
+
+### Delete task
+DELETE http://localhost:8080/api/v1/tasks/1
+
+### Validation error
+POST http://localhost:8080/api/v1/tasks
+Content-Type: application/json
+
+{ "title": "", "priority": "HIGH" }
+
+### Categories
+GET http://localhost:8080/api/v1/categories
+
+### Create category
+POST http://localhost:8080/api/v1/categories
+Content-Type: application/json
+
+{ "name": "Sport", "color": "#f97316" }
+
+### Statistics
+GET http://localhost:8080/api/v1/statistics
